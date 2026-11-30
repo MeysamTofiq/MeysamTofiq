@@ -7,6 +7,8 @@
 **توسعه‌دهنده نرم‌افزارهای ویندوز، وب و اتوماسیون**
 
 [![Profile Views](https://komarev.com/ghpvc/?username=MeysamTofiq&color=00B4D8&style=for-the-badge&label=VIEW)](https://github.com/MeysamTofiq)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meysam-tofiq-4227862b9/)
+[![License](https://img.shields.io/badge/Code%20License-MIT-yellow?style=for-the-badge)](https://github.com/MeysamTofiq)
 
 </div>
 
@@ -53,6 +55,10 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=MeysamTofiq&show_icons=true&theme=tokyonight&hide_border=true&locale=en" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeysamTofiq&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MeysamTofiq&hide_border=true&theme=tokyonight" height="165" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=MeysamTofiq&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=8" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
 
