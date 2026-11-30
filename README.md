@@ -36,6 +36,7 @@
 
 | پروژه | توضیح | تکنولوژی |
 |---|---|---|
+| [📈 sales-dashboard-builder](https://github.com/MeysamTofiq/sales-dashboard-builder) | داشبوردساز فروش از اکسل با تحلیل و نمودار · Excel → Sales Dashboard with charts & analysis | Python · PyQt5 · pandas |
 | [🎯 eisenhower-task-manager](https://github.com/MeysamTofiq/eisenhower-task-manager) | مدیریت وظایف ماتریس آیزنهاور + چت بلادرنگ · Eisenhower matrix + live chat | Flask · React · SocketIO |
 | [🍬 mgp-price-list](https://github.com/MeysamTofiq/mgp-price-list) | ساخت لیست قیمت حرفه‌ای از اکسل خام · Price list builder from raw Excel | Python · PyQt5 |
 | [📊 tavat-finance-excel](https://github.com/MeysamTofiq/tavat-finance-excel) | فایل حسابداری خودکار فروشگاه · Automated store accounting workbook | Excel · Formulas |
