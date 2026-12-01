@@ -76,6 +76,6 @@
   <img src="https://raw.githubusercontent.com/MeysamTofiq/MeysamTofiq/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%" />
 </picture>
 
-<img src="banner.svg" style="transform:rotate(180deg)" width="100%" />
+<img src="banner-footer.svg" width="100%" />
 
 </div>

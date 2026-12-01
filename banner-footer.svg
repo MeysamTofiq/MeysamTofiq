@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="180" viewBox="0 0 850 180">
+<g transform="rotate(180 425 90)">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="45%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3a7bd5" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00b4d8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#90e0ef" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="850" height="180" fill="url(#bg)"/>
+  <path d="M0,140 C180,110 320,165 500,135 C650,110 760,140 850,120 L850,180 L0,180 Z" fill="url(#wave1)"/>
+  <path d="M0,158 C200,135 380,175 560,150 C700,132 780,152 850,140 L850,180 L0,180 Z" fill="url(#wave2)"/>
+  <text x="425" y="80" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Meysam Tofiq</text>
+  <text x="425" y="112" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#9adcf0">Software Developer | Desktop &amp; Web Automation</text>
+</g>
+</svg>
