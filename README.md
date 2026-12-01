@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Meysam%20Tofiq&fontSize=42&fontColor=fff&animation=fadeIn&desc=Software%20Developer%20%7C%20Desktop%20%26%20Web%20Automation&descSize=18&descAlignY=62" width="100%" />
+<img src="banner.svg" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=620&lines=Windows+Desktop+Apps;Web+%26+3D+Experiences;Python+%C2%B7+PHP+%C2%B7+JavaScript;Automation+is+my+superpower+%F0%9F%A4%96" alt="Typing SVG" />
 
@@ -36,6 +36,7 @@
 
 | پروژه | توضیح | تکنولوژی |
 |---|---|---|
+| [🖼 product-catalog-builder](https://github.com/MeysamTofiq/product-catalog-builder) | کاتالوگ‌ساز عکس‌دار محصولات از اکسل · Excel → photo product catalog PDF | PySide6 · Jinja2 · Playwright |
 | [📈 sales-dashboard-builder](https://github.com/MeysamTofiq/sales-dashboard-builder) | داشبوردساز فروش از اکسل با تحلیل و نمودار · Excel → Sales Dashboard with charts & analysis | Python · PyQt5 · pandas |
 | [🎯 eisenhower-task-manager](https://github.com/MeysamTofiq/eisenhower-task-manager) | مدیریت وظایف ماتریس آیزنهاور + چت بلادرنگ · Eisenhower matrix + live chat | Flask · React · SocketIO |
 | [🍬 mgp-price-list](https://github.com/MeysamTofiq/mgp-price-list) | ساخت لیست قیمت حرفه‌ای از اکسل خام · Price list builder from raw Excel | Python · PyQt5 |
@@ -75,6 +76,6 @@
   <img src="https://raw.githubusercontent.com/MeysamTofiq/MeysamTofiq/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+<img src="banner.svg" style="transform:rotate(180deg)" width="100%" />
 
 </div>
