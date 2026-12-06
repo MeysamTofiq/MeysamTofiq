@@ -36,6 +36,7 @@
 
 | پروژه | توضیح | تکنولوژی |
 |---|---|---|
+| [🧵 dorsa-sewing-school](https://github.com/MeysamTofiq/dorsa-sewing-school) | سامانه آموزش خیاطی؛ دوره‌ها، هنرجویان و مدرسین · Sewing-school learning platform (source snapshot) | Next.js · React · Prisma · SQLite |
 | [🖼 product-catalog-builder](https://github.com/MeysamTofiq/product-catalog-builder) | کاتالوگ‌ساز عکس‌دار محصولات از اکسل · Excel → photo product catalog PDF | PySide6 · Jinja2 · Playwright |
 | [📈 sales-dashboard-builder](https://github.com/MeysamTofiq/sales-dashboard-builder) | داشبوردساز فروش از اکسل با تحلیل و نمودار · Excel → Sales Dashboard with charts & analysis | Python · PyQt5 · pandas |
 | [🎯 eisenhower-task-manager](https://github.com/MeysamTofiq/eisenhower-task-manager) | مدیریت وظایف ماتریس آیزنهاور + چت بلادرنگ · Eisenhower matrix + live chat | Flask · React · SocketIO |
