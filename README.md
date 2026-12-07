@@ -2,11 +2,13 @@
 
 <img src="banner.svg" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=620&lines=Windows+Desktop+Apps;Web+%26+3D+Experiences;Python+%C2%B7+PHP+%C2%B7+JavaScript;Automation+is+my+superpower+%F0%9F%A4%96" alt="Typing SVG" />
-
 # 👋 سلام، میثم توفیق هستم
 
+**Hi, I'm Meysam Tofiq**
+
 **توسعه‌دهنده نرم‌افزارهای ویندوز، وب و اتوماسیون**
+
+**Windows & Web Software Developer · Automation**
 
 [![Profile Views](https://komarev.com/ghpvc/?username=MeysamTofiq&color=00B4D8&style=for-the-badge&label=VIEW)](https://github.com/MeysamTofiq)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meysam-tofiq-4227862b9/)
@@ -56,22 +58,17 @@
 
 <div align="center">
 
-## 📈 آمار گیت‌هاب
+## 📈 آمار گیت‌هاب | GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=MeysamTofiq&show_icons=true&theme=tokyonight&hide_border=true&locale=en" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeysamTofiq&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MeysamTofiq&theme=tokyonight" alt="نمای کلی فعالیت گیت‌هاب — GitHub activity overview" height="150" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MeysamTofiq&theme=tokyonight" alt="زبان‌ها بر اساس تعداد مخزن — Languages by repository" height="150" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MeysamTofiq&theme=tokyonight" height="150" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MeysamTofiq&theme=tokyonight" height="150" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MeysamTofiq&theme=tokyonight" alt="زبان‌ها بر اساس کامیت — Languages by commit" height="150" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MeysamTofiq&theme=tokyonight" alt="زمان فعالیت به وقت UTC — Activity times in UTC" height="150" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MeysamTofiq&theme=tokyonight" height="150" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MeysamTofiq&theme=tokyonight" height="150" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MeysamTofiq&hide_border=true&theme=tokyonight" alt="روزهای متوالی فعالیت — Contribution streak" height="165" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MeysamTofiq&hide_border=true&theme=tokyonight" height="165" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=MeysamTofiq&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=8" width="100%" />
-
-## 🐍 مارِ کدنویسی من
+## 🐍 مارِ کدنویسی من | Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeysamTofiq/MeysamTofiq/output/github-contribution-grid-snake-dark.svg" />
