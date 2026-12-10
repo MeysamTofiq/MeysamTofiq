@@ -34,25 +34,102 @@
 
 ---
 
-## 🚀 پروژه‌های منتشر شده (Public Projects)
+## 🚀 پروژه‌ها | Projects
 
-| پروژه | توضیح | تکنولوژی |
-|---|---|---|
-| [🎬 ae-beat-edit-assistant](https://github.com/MeysamTofiq/ae-beat-edit-assistant) | دستیار تدوین با ضرب‌آهنگ؛ مارکرگذاری، ساخت کامپ و چیدمان رسانه · Beat markers, interval comps & media placement | After Effects · ExtendScript · ScriptUI |
-| [🧵 dorsa-sewing-school](https://github.com/MeysamTofiq/dorsa-sewing-school) | سامانه آموزش خیاطی؛ دوره‌ها، هنرجویان و مدرسین · Sewing-school learning platform (source snapshot) | Next.js · React · Prisma · SQLite |
-| [🖼 product-catalog-builder](https://github.com/MeysamTofiq/product-catalog-builder) | کاتالوگ‌ساز عکس‌دار محصولات از اکسل · Excel → photo product catalog PDF | PySide6 · Jinja2 · Playwright |
-| [📈 sales-dashboard-builder](https://github.com/MeysamTofiq/sales-dashboard-builder) | داشبوردساز فروش از اکسل با تحلیل و نمودار · Excel → Sales Dashboard with charts & analysis | Python · PyQt5 · pandas |
-| [🎯 eisenhower-task-manager](https://github.com/MeysamTofiq/eisenhower-task-manager) | مدیریت وظایف ماتریس آیزنهاور + چت بلادرنگ · Eisenhower matrix + live chat | Flask · React · SocketIO |
-| [🍬 mgp-price-list](https://github.com/MeysamTofiq/mgp-price-list) | ساخت لیست قیمت حرفه‌ای از اکسل خام · Price list builder from raw Excel | Python · PyQt5 |
-| [📊 tavat-finance-excel](https://github.com/MeysamTofiq/tavat-finance-excel) | فایل حسابداری خودکار فروشگاه · Automated store accounting workbook | Excel · Formulas |
-| [🏫 mahdyar-kindergarten-site](https://github.com/MeysamTofiq/mahdyar-kindergarten-site) | وب‌سایت سه‌بعدی مهدکودک · 3D kindergarten website | Three.js · Vite |
-| [🐝 honey-3d-journey](https://github.com/MeysamTofiq/honey-3d-journey) | سفر سه‌بعدی زنبور از کندو با اسکرول · Scroll-driven 3D bee journey | HTML · CSS · JS |
-| [🎠 gsap-circular-gallery](https://github.com/MeysamTofiq/gsap-circular-gallery) | گالری چرخان محصول با اسکرول · Circular scroll gallery | GSAP · ScrollTrigger |
-| [📑 excel-merger-pro](https://github.com/MeysamTofiq/excel-merger-pro) | ادغام شیت‌های اکسل زیر هم با حفظ استایل · Stack & merge Excel sheets | Python · openpyxl |
-| [🗂 file-rename-manager](https://github.com/MeysamTofiq/file-rename-manager) | تغییر نام گروهی فایل‌ها با اکسل · Excel-based bulk file rename | Python · pandas |
-| [🚚 cargo-cost-calculator](https://github.com/MeysamTofiq/cargo-cost-calculator) | محاسبه هزینه حمل بر اساس شهرستان · City-based cargo cost calculator | Python · Flet |
-| [🎂 birthday-reminder-pro](https://github.com/MeysamTofiq/birthday-reminder-pro) | یادآور تولد پرسنل و مشتریان از اکسل · Excel birthday reminder | PyQt5 · Fluent |
-| [⏰ windows-task-alarm](https://github.com/MeysamTofiq/windows-task-alarm) | مدیریت کارها با تقویم شمسی و آلارم · Task manager with Jalali calendar & alarms | Python · Flet |
+<p align="center">۲۰ مخزن: ۱۶ برنامهٔ عمومی، ۳ پروژهٔ خصوصی و پروفایل<br>20 repositories: 16 public apps, 3 private projects, and this profile</p>
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">پروژه / Project</th>
+      <th align="center">توضیحات / Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/didban-inventory">didban&#8209;inventory</a></td>
+      <td align="center">دیدبان&nbsp;موجودی&nbsp;و&nbsp;گزارش&nbsp;کم‌فروش‌ها<br>Inventory&nbsp;&amp;&nbsp;slow-moving&nbsp;stock&nbsp;reports</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/product-catalog-builder">product&#8209;catalog&#8209;builder</a></td>
+      <td align="center">کاتالوگ‌ساز&nbsp;محصولات&nbsp;با&nbsp;ویرایش&nbsp;تم<br>Photo&nbsp;catalogs&nbsp;&amp;&nbsp;theme&nbsp;editing</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/sales-dashboard-builder">sales&#8209;dashboard&#8209;builder</a></td>
+      <td align="center">داشبورد&nbsp;فروش&nbsp;و&nbsp;تحلیل&nbsp;دوره‌ای<br>Sales&nbsp;dashboards&nbsp;&amp;&nbsp;period&nbsp;analysis</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/mgp-price-list">mgp&#8209;price&#8209;list</a></td>
+      <td align="center">ساخت&nbsp;لیست&nbsp;قیمت&nbsp;از&nbsp;اکسل<br>Excel&nbsp;price&nbsp;list&nbsp;builder</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/tavat-finance-excel">tavat&#8209;finance&#8209;excel</a></td>
+      <td align="center">فایل&nbsp;حسابداری&nbsp;خودکار&nbsp;فروشگاه<br>Automated&nbsp;store&nbsp;accounting</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/excel-merger-pro">excel&#8209;merger&#8209;pro</a></td>
+      <td align="center">ادغام&nbsp;شیت‌های&nbsp;اکسل&nbsp;با&nbsp;حفظ&nbsp;قالب<br>Merge&nbsp;Excel&nbsp;sheets&nbsp;with&nbsp;styles</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/file-rename-manager">file&#8209;rename&#8209;manager</a></td>
+      <td align="center">تغییر&nbsp;نام&nbsp;گروهی&nbsp;فایل‌ها&nbsp;با&nbsp;اکسل<br>Excel-based&nbsp;bulk&nbsp;file&nbsp;renaming</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/cargo-cost-calculator">cargo&#8209;cost&#8209;calculator</a></td>
+      <td align="center">محاسبهٔ&nbsp;هزینهٔ&nbsp;حمل&nbsp;بر&nbsp;اساس&nbsp;شهر<br>City-based&nbsp;cargo&nbsp;cost&nbsp;calculator</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/eisenhower-task-manager">eisenhower&#8209;task&#8209;manager</a></td>
+      <td align="center">مدیریت&nbsp;وظایف&nbsp;آیزنهاور&nbsp;و&nbsp;گفت‌وگو<br>Eisenhower&nbsp;tasks&nbsp;&amp;&nbsp;live&nbsp;chat</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/windows-task-alarm">windows&#8209;task&#8209;alarm</a></td>
+      <td align="center">مدیریت&nbsp;کارها&nbsp;با&nbsp;تقویم&nbsp;شمسی&nbsp;و&nbsp;آلارم<br>Jalali&nbsp;task&nbsp;manager&nbsp;&amp;&nbsp;alarms</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/birthday-reminder-pro">birthday&#8209;reminder&#8209;pro</a></td>
+      <td align="center">یادآور&nbsp;تولد&nbsp;با&nbsp;اطلاعات&nbsp;اکسل<br>Excel-based&nbsp;birthday&nbsp;reminders</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/dorsa-sewing-school">dorsa&#8209;sewing&#8209;school</a></td>
+      <td align="center">درسا،&nbsp;سامانهٔ&nbsp;آموزش&nbsp;خیاطی<br>Dorsa&nbsp;sewing&nbsp;school&nbsp;platform</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/mahdyar-kindergarten-site">mahdyar&#8209;kindergarten&#8209;site</a></td>
+      <td align="center">وب‌سایت&nbsp;سه‌بعدی&nbsp;مهدکودک&nbsp;مهدیار<br>Mahdyar&nbsp;3D&nbsp;kindergarten&nbsp;website</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/honey-3d-journey">honey&#8209;3d&#8209;journey</a></td>
+      <td align="center">سفر&nbsp;سه‌بعدی&nbsp;زنبور&nbsp;به&nbsp;قلب&nbsp;کندو<br>A&nbsp;3D&nbsp;bee&nbsp;journey&nbsp;into&nbsp;the&nbsp;hive</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/gsap-circular-gallery">gsap&#8209;circular&#8209;gallery</a></td>
+      <td align="center">گالری&nbsp;چرخان&nbsp;محصولات&nbsp;با&nbsp;اسکرول<br>Scroll-driven&nbsp;circular&nbsp;gallery</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/ae-beat-edit-assistant">ae&#8209;beat&#8209;edit&#8209;assistant</a></td>
+      <td align="center">دستیار&nbsp;تدوین&nbsp;ضرب‌آهنگ&nbsp;در&nbsp;افتر&nbsp;افکت<br>After&nbsp;Effects&nbsp;beat&nbsp;editing&nbsp;assistant</td>
+    </tr>
+    <tr>
+      <td align="center">🔒&nbsp;<a href="https://github.com/MeysamTofiq/aipersons-btms">aipersons&#8209;btms</a></td>
+      <td align="center">آیپرس،&nbsp;منابع&nbsp;انسانی&nbsp;و&nbsp;اتوماسیون<br>Aipersons&nbsp;HR&nbsp;&amp;&nbsp;workflow&nbsp;automation</td>
+    </tr>
+    <tr>
+      <td align="center">🔒&nbsp;<a href="https://github.com/MeysamTofiq/personnel-manager-pro">personnel&#8209;manager&#8209;pro</a></td>
+      <td align="center">سامانهٔ&nbsp;مدیریت&nbsp;امور&nbsp;پرسنلی<br>Personnel&nbsp;management&nbsp;system</td>
+    </tr>
+    <tr>
+      <td align="center">🔒&nbsp;<a href="https://github.com/MeysamTofiq/dariche-monitor">dariche&#8209;monitor</a></td>
+      <td align="center">پروژهٔ&nbsp;خصوصی&nbsp;دریچه<br>Dariche&nbsp;private&nbsp;project</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/MeysamTofiq">MeysamTofiq</a></td>
+      <td align="center">پروفایل&nbsp;و&nbsp;معرفی&nbsp;پروژه‌ها<br>Developer&nbsp;profile&nbsp;&amp;&nbsp;portfolio</td>
+    </tr>
+  </tbody>
+</table>
+
+<p align="center">🔒 مخزن‌های خصوصی فقط برای افراد مجاز باز می‌شوند.<br>🔒 Private repositories are accessible to authorized users only.</p>
 
 ---
 
