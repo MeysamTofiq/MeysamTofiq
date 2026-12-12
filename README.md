@@ -36,7 +36,7 @@
 
 ## 🚀 پروژه‌ها | Projects
 
-<p align="center">۲۰ مخزن: ۱۶ برنامهٔ عمومی، ۳ پروژهٔ خصوصی و پروفایل<br>20 repositories: 16 public apps, 3 private projects, and this profile</p>
+<p align="center">۲۱ مخزن: ۱۶ برنامهٔ عمومی، یک معرفی ربات، ۳ پروژهٔ خصوصی و پروفایل<br>21 repositories: 16 public apps, 1 bot showcase, 3 private projects, and this profile</p>
 
 <table align="center">
   <thead>
@@ -46,6 +46,10 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/divar-alert-bot">divar&#8209;alert&#8209;bot</a></td>
+      <td align="center">ربات&nbsp;اعلان&nbsp;دیوار؛&nbsp;معرفی&nbsp;امکانات<br>Divar&nbsp;alert&nbsp;bot&nbsp;feature&nbsp;showcase</td>
+    </tr>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/didban-inventory">didban&#8209;inventory</a></td>
       <td align="center">دیدبان&nbsp;موجودی&nbsp;و&nbsp;گزارش&nbsp;کم‌فروش‌ها<br>Inventory&nbsp;&amp;&nbsp;slow-moving&nbsp;stock&nbsp;reports</td>
