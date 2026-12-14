@@ -36,7 +36,7 @@
 
 ## 🚀 پروژه‌ها | Projects
 
-<p align="center">۲۱ مخزن: ۱۶ برنامهٔ عمومی، یک معرفی ربات، ۳ پروژهٔ خصوصی و پروفایل<br>21 repositories: 16 public apps, 1 bot showcase, 3 private projects, and this profile</p>
+<p align="center">۲۲ مخزن شامل ۱۷ برنامهٔ عمومی، یک معرفی ربات، ۳ پروژهٔ خصوصی و پروفایل<br>22 repositories including 17 public apps, 1 bot showcase, 3 private projects, and this profile</p>
 
 <table align="center">
   <thead>
@@ -46,6 +46,10 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/payamnashr-crm">payamnashr&#8209;crm</a></td>
+      <td align="center">پیغامنشر، مدیریت ارتباط با مشتری با فرم‌ساز و داشبورد (در حال توسعه)<br>Persian CRM with custom forms and dashboards (work in progress)</td>
+    </tr>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/divar-alert-bot">divar&#8209;alert&#8209;bot</a></td>
       <td align="center">ربات&nbsp;اعلان&nbsp;دیوار؛&nbsp;معرفی&nbsp;امکانات<br>Divar&nbsp;alert&nbsp;bot&nbsp;feature&nbsp;showcase</td>
