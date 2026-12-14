@@ -1,0 +1,17 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پیغامنشر | Payamnashr CRM</title>
+<style>@font-face{font-family:Vazirmatn;src:url(Vazirmatn-Variable.woff2)}body{font:16px/1.7 Vazirmatn,sans-serif;width:min(1040px,92%);margin:32px auto;background:#f7f8f5;color:#102d36}a{color:#08655f}nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}button{background:white;color:#07534e;border:1px solid #08655f;font:inherit;padding:8px 12px;border-radius:8px;cursor:pointer}button[aria-pressed=true]{background:#08655f;color:white}img{width:100%;border:1px solid #ccd9d7;border-radius:12px}</style>
+<a href="./">نمونه‌کارها | Portfolio</a> · <a href="https://github.com/MeysamTofiq/payamnashr-crm">GitHub</a>
+<h1>پیغامنشر | Payamnashr CRM</h1>
+<p>تور تصویری نسخهٔ در حال توسعه با اطلاعات ساختگی. برای مشاهدهٔ هر صفحه دکمهٔ آن را انتخاب کنید.<br>Screenshot tour of the development build with synthetic data.</p>
+<nav><button data-file="dashboard" aria-pressed="true">داشبورد | Dashboard</button><button data-file="form-builder">فرم‌ساز | Forms</button><button data-file="notes">پرونده | Notes</button><button data-file="catalog">کاتالوگ | Catalog</button><button data-file="import">ورود داده | Import</button></nav>
+<img id="screen" src="crm/dashboard.webp" alt="داشبورد | Dashboard">
+<script>
+const image=document.querySelector('#screen')
+const buttons=document.querySelectorAll('button')
+for(const button of buttons) button.onclick=()=>{
+ for(const item of buttons)item.setAttribute('aria-pressed',String(item===button))
+ image.src=`crm/${button.dataset.file}.webp`
+ image.alt=button.textContent
+}
+</script></html>

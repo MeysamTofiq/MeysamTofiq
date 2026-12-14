@@ -12,23 +12,32 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=MeysamTofiq&color=00B4D8&style=for-the-badge&label=VIEW)](https://github.com/MeysamTofiq)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meysam-tofiq-4227862b9/)
-[![License](https://img.shields.io/badge/Code%20License-MIT-yellow?style=for-the-badge)](https://github.com/MeysamTofiq)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Demo-08665d?style=for-the-badge)](https://meysamtofiq.github.io/MeysamTofiq/)
 
 </div>
 
 ---
 
-## 🧑‍💻 درباره من
+## درباره من | About me
 
-- 🔭 برنامه‌نویس ابزارهای **ویندوزی کاربردی** (PyQt5 / Flet) و سامانه‌های **وب** (PHP / Flask)
-- 🤖 عاشق **اتوماسیون** — هر کار تکراری را برایم بنویس، برنامه‌اش را می‌سازم!
-- 🗓 متخصص **تقویم شمسی** در نرم‌افزارها (jdatetime)
-- 🌐 تجربه سایت‌های سه‌بعدی و انیمیشن‌های اسکرولی (Three.js / GSAP)
-- 💼 [رزومه من در لینکدین](https://www.linkedin.com/in/meysam-tofiq-4227862b9/)
+<div dir="rtl">
+
+برای تیم‌های فروش و عملیات نرم‌افزار می‌سازم. کارم از بررسی فایل‌ها و فرایندهای روزمره شروع می‌شود و تا طراحی رابط، پیاده‌سازی منطق برنامه، آزمون و انتشار ادامه دارد.
+
+- **تحلیل داده و گزارش‌گیری** با Python، pandas و openpyxl داده‌های Excel را پاک‌سازی و یکپارچه می‌کنم. [داشبوردساز فروش](https://github.com/MeysamTofiq/sales-dashboard-builder) روند خرید مشتری و عملکرد کارشناسان را در یک گزارش HTML تعاملی و آفلاین نمایش می‌دهد.
+- **توسعهٔ وب و طراحی API** در [پیغامنشر](https://github.com/MeysamTofiq/payamnashr-crm) با TypeScript، Next.js و MongoDB روی فرم‌های قابل تنظیم، دسترسی در سطح فیلد، تاریخچهٔ تغییرات و ثبت تراکنشی اطلاعات کار می‌کنم.
+- **نرم‌افزار ویندوز و اتوماسیون** با PyQt و PySide ابزارهایی برای پردازش گروهی فایل‌ها و [ساخت کاتالوگ PDF از عکس و اکسل](https://github.com/MeysamTofiq/product-catalog-builder) توسعه می‌دهم.
+- **طراحی رابط کاربری** تجربهٔ ساخت رابط‌های فارسی و راست‌به‌چپ با React و صفحات سه‌بعدی تعاملی با Three.js و GSAP دارم.
+
+</div>
+
+I build desktop and web software for sales and operations teams. My Python tools turn spreadsheets into offline reports and product catalogs. I’m also developing Payamnashr, a Persian CRM with configurable forms, field-level permissions and an audit trail, using Next.js, TypeScript and MongoDB.
+
+[دموی فروش | Try the sales dashboard](https://meysamtofiq.github.io/MeysamTofiq/sales.html) · [نمونه‌کارها | Portfolio](https://meysamtofiq.github.io/MeysamTofiq/) · [گفت‌وگو دربارهٔ همکاری | Contact me on LinkedIn](https://www.linkedin.com/in/meysam-tofiq-4227862b9/)
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=python,php,js,threejs,react,flask,pyqt,vite,sqlite,git,github,docker&theme=dark)
+![Skills](https://skillicons.dev/icons?i=python,ts,nextjs,react,mongodb,php,flask,sqlite,threejs,qt,git,github&theme=dark)
 
 </div>
 
