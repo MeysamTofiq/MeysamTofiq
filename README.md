@@ -61,7 +61,7 @@ I build desktop and web software for sales and operations teams. My Python tools
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/axaro-showcase">Axaro</a></td>
-      <td align="center">معرفی فروشگاه آکسارو، مدیریت موجودی، ثبت گروهی کالا و تطبیق عکس با کد کالا<br>Storefront showcase with inventory tracking, bulk imports and photo matching by SKU</td>
+      <td align="center">آکسارو، فروشگاه اینترنتی و حسابداری انبار با محاسبهٔ سود هر سفارش، ثبت گروهی کالا و تطبیق خودکار عکس‌ها<br>Axaro storefront showcase with inventory accounting, order-level profit reports and bulk product imports</td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/divar-alert-bot">divar&#8209;alert&#8209;bot</a></td>
