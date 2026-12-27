@@ -57,14 +57,20 @@ footer { padding: 24px 0 40px; border-top: 1px solid var(--rule); font-size: 16p
 .entry { border-top: 1px solid var(--rule); padding: 18px 0; gap: 10px 20px; }
 .entry a { font-size: 19px; }
 .entry a::after { content: ' ↗'; font-weight: 400; }
-.entry p, .private { font-size: 16px; }
+.entry p { font-size: 16px; }
 .entry span { font-size: 14px; color: #42605d; direction: ltr; }
-.private { padding: 16px 0 32px; }
+.group:last-child { padding-bottom: 32px; }
 .project { max-width: 1024px; margin: auto; }
 .project .intro { padding-bottom: 28px; }
 .project h1 { font-size: clamp(30px, 4.2vw, 46px); }
 .project p + p { margin-top: 12px; }
 .project .intro p[lang=en] { font-size: 16px; max-width: 78ch; }
+.features { margin-bottom: 32px; }
+.features h2 { font-size: 22px; margin-bottom: 12px; }
+.features ul { padding-inline-start: 22px; margin: 0; max-width: 82ch; color: var(--muted); }
+.features li + li { margin-top: 8px; }
+.features li::marker { color: var(--accent); }
+.features strong { color: var(--ink); }
 .project figure { margin: 0 auto 40px; }
 .project figure a { display: block; width: fit-content; max-width: 100%; margin: auto; }
 .project img { display: block; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); }

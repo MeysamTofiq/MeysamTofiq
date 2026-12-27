@@ -45,7 +45,7 @@ I build desktop and web software for sales and operations teams. My Python tools
 
 ## 🚀 پروژه‌ها | Projects
 
-<p align="center">۲۳ پروژه: ۱۸ برنامهٔ عمومی، ۲ معرفی پروژه و ۳ پروژهٔ خصوصی<br>23 projects: 18 public applications, 2 showcases and 3 private projects</p>
+<p align="center">۲۳ پروژه با معرفی عمومی: ۱۸ برنامه و ۵ نمونه‌کار با توضیحات و تصویر<br>23 public project pages: 18 applications and 5 showcases</p>
 
 <p align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/#work">فهرست پروژه‌ها و تصاویر محیط برنامه‌ها | Browse projects and interface previews</a></p>
 
@@ -138,21 +138,21 @@ I build desktop and web software for sales and operations teams. My Python tools
       <td align="center">دستیار&nbsp;تدوین&nbsp;ضرب‌آهنگ&nbsp;در&nbsp;افتر&nbsp;افکت<br>After&nbsp;Effects&nbsp;beat&nbsp;editing&nbsp;assistant</td>
     </tr>
     <tr>
-      <td align="center">🔒&nbsp;<a href="https://github.com/MeysamTofiq/aipersons-btms">aipersons&#8209;btms</a></td>
-      <td align="center">آیپرس،&nbsp;منابع&nbsp;انسانی&nbsp;و&nbsp;اتوماسیون<br>Aipersons&nbsp;HR&nbsp;&amp;&nbsp;workflow&nbsp;automation</td>
+      <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html">Aipersons BTMS</a></td>
+      <td align="center">آیپرس؛ مدیریت منابع انسانی، طراحی فرایند و کارتابل سازمانی<br>HR management, visual workflow design and team inboxes</td>
     </tr>
     <tr>
-      <td align="center">🔒&nbsp;<a href="https://github.com/MeysamTofiq/personnel-manager-pro">personnel&#8209;manager&#8209;pro</a></td>
-      <td align="center">سامانهٔ&nbsp;مدیریت&nbsp;امور&nbsp;پرسنلی<br>Personnel&nbsp;management&nbsp;system</td>
+      <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/personnel-manager-pro.html">Personnel Manager Pro</a></td>
+      <td align="center">مدیریت پروندهٔ پرسنلی، مرخصی، مأموریت و مساعده<br>Staff records, leave requests, business trips and salary advances</td>
     </tr>
     <tr>
-      <td align="center">🔒&nbsp;<a href="https://github.com/MeysamTofiq/dariche-monitor">dariche&#8209;monitor</a></td>
-      <td align="center">پروژهٔ&nbsp;خصوصی&nbsp;دریچه<br>Dariche&nbsp;private&nbsp;project</td>
+      <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/dariche-monitor.html">Dariche Monitor</a></td>
+      <td align="center">دریچه؛ ربات تلگرام برای دریافت استعلام‌های عمومی کالا با فیلترهای شخصی<br>Telegram alerts for product inquiries by keyword and category</td>
     </tr>
   </tbody>
 </table>
 
-<p align="center">🔒 مخزن‌های خصوصی فقط برای افراد مجاز باز می‌شوند.<br>🔒 Private repositories are accessible to authorized users only.</p>
+<p align="center">معرفی، امکانات و تصاویر سه پروژهٔ آخر برای همه قابل مشاهده است. کد منبع آن‌ها خصوصی است.<br>Anyone can view the last three projects’ features and previews. Their source repositories remain private.</p>
 
 ---
 
