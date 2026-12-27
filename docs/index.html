@@ -1,42 +1,328 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>میثم توفیق | Meysam Tofiq · Software Developer</title>
-<meta name="description" content="نمونه‌کارهای میثم توفیق، از داشبورد تعاملی فروش تا CRM فارسی و اتوماسیون اکسل. Explore an interactive sales dashboard, Persian CRM and desktop tools.">
-<meta property="og:image" content="https://meysamtofiq.github.io/MeysamTofiq/dashboard.webp">
-<style>
-@font-face{font-family:Vazirmatn;src:url(Vazirmatn-Variable.woff2);font-display:swap}
-*{box-sizing:border-box}body{margin:auto;width:min(1180px,90%);font:17px/1.85 Vazirmatn,Arial,sans-serif;color:#102d36;background:#f7f8f5}header,nav,footer,.actions,.row{display:flex;align-items:center;justify-content:space-between;gap:20px}header,footer{padding:24px 0;flex-wrap:wrap;border-bottom:1px solid #ccd9d7}header b{font-size:20px}nav{font-size:15px}button,a{color:#08655f;font:inherit;font-weight:650;text-decoration:none}button{cursor:pointer;background:none;border:1px solid #9abdb9;border-radius:8px;padding:3px 12px}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid #bf5e24;outline-offset:4px}
-section{padding:clamp(40px,7vw,96px) 0}.hero{display:grid;gap:48px;align-items:center}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(40px,5vw,68px);line-height:1.22;letter-spacing:-.035em;margin:12px 0 22px}p{color:#405965;max-width:60ch}small{color:#08655f;font-weight:650}figure{background:#d4ebe5;border-radius:24px;padding:5%;background-image:radial-gradient(#97c3bd 1px,transparent 1px);background-size:16px 16px}img{display:block;width:100%;border-radius:12px;box-shadow:0 10px 28px #102d3640}.actions{justify-content:flex-start;flex-wrap:wrap;margin-top:28px}.primary{background:#09665e;color:white;padding:12px 22px;border-radius:10px}.primary:hover{background:#10464a}h2{font-size:32px;margin-bottom:24px}.row{padding:22px 0;border-top:1px solid #ccd9d7;flex-wrap:wrap}.row span{font:14px monospace;color:#42605d;direction:ltr}.row a{font-size:21px}.row p{font-size:16px}.row a:after{content:' ↗'}#work{padding-top:16px}footer{border-top:1px solid #ccd9d7;margin-bottom:32px}html[dir=ltr] body{line-height:1.6}html[dir=ltr] h1{font-size:clamp(40px,4.4vw,60px)}@media(min-width:880px){.hero{grid-template-columns: .9fr 1.15fr}}@media(max-width:480px){nav{width:100%}.hero{gap:32px}.actions{gap:16px}.row{gap:8px}}
-</style>
-<header><b dir="ltr">Meysam Tofiq <span style="color:#08776b">/ MT</span></b><nav><a href="#work" data-en="Projects">پروژه‌ها</a><a href="https://github.com/MeysamTofiq">GitHub</a><button id="language" data-en="فارسی">English</button></nav></header>
-<main>
-<section class="hero">
-<div><small data-en="Meysam Tofiq · Software developer">میثم توفیق · توسعه‌دهندهٔ نرم‌افزار</small>
-<h1 data-en="Software for sales teams">نرم‌افزار برای تیم‌های فروش</h1>
-<p data-en="I build Windows and web tools for tracking customers, preparing catalogs and turning Excel files into sales reports. Try filtering six months of sample sales by representative.">برای پیگیری مشتری، ساخت کاتالوگ و تحلیل فایل‌های اکسل، ابزارهای ویندوز و وب می‌سازم. در دموی زیر می‌توانید فروش شش ماه را با داده‌های ساختگی به تفکیک کارشناس ببینید.</p>
-<div class="actions"><a class="primary" href="sales.html" data-en="Try the sales demo">اجرای دموی فروش</a><a href="https://www.linkedin.com/in/meysam-tofiq-4227862b9/" data-en="Get in touch ↗">گفت‌وگو در لینکدین ↗</a></div></div>
-<figure><a href="sales.html"><picture><source media="(prefers-reduced-motion:reduce)" srcset="dashboard.webp"><img src="filters.gif" alt="دموی فیلتر فروش | Sales filter demo"></picture></a></figure>
-</section>
-<section id="work"><h2 data-en="Selected work">پروژه‌های منتخب</h2>
-<div class="row"><div><a href="https://github.com/MeysamTofiq/sales-dashboard-builder" data-en="Sales Dashboard Builder">داشبوردساز فروش</a><p data-en="Turn Excel data into an interactive report you can open offline.">تبدیل اکسل به گزارش تعاملی قابل مشاهده بدون اینترنت</p></div><span>Python · pandas · PyQt5</span></div>
-<div class="row"><div><a href="https://github.com/MeysamTofiq/payamnashr-crm" data-en="Payamnashr CRM · In development">پیغامنشر · در حال توسعه</a><p data-en="Build forms, set permissions and follow customer history in Persian.">فرم‌ساز، سطوح دسترسی و تاریخچهٔ پروندهٔ مشتری</p><a style="font-size:15px" href="crm.html" data-en="Explore the interface">مرور تصویری محیط برنامه</a></div><span>Next.js · TypeScript · MongoDB</span></div>
-<div class="row"><div><a href="https://github.com/MeysamTofiq/product-catalog-builder" data-en="Catalog Studio">کاتالوگ‌ساز محصولات</a><p data-en="Combine product photos and spreadsheet data into PDF catalogs.">ساخت کاتالوگ PDF از مشخصات و تصاویر محصولات</p></div><span>Python · PySide6</span></div>
-<div class="row"><div><a href="https://github.com/MeysamTofiq/didban-inventory" data-en="Didban Inventory">دیدبان موجودی</a><p data-en="Identify slow-moving products in inventory spreadsheets.">شناسایی کالاهای کم‌فروش در گزارش‌های موجودی</p></div><span>Python · Excel</span></div>
-<div class="row"><div><a href="https://github.com/MeysamTofiq/dorsa-sewing-school" data-en="Dorsa Sewing School">آموزشگاه خیاطی درسا</a><p data-en="A Persian platform for sewing courses.">سامانهٔ فارسی آموزش خیاطی</p></div><span>React · Next.js · Prisma</span></div>
-<div class="row"><div><a href="https://github.com/MeysamTofiq/mahdyar-kindergarten-site" data-en="Mahdyar Kindergarten">مهدکودک مهدیار</a><p data-en="An interactive 3D website for a kindergarten.">وب‌سایت تعاملی سه‌بعدی مهدکودک</p></div><span>Three.js · Vite</span></div>
-</section></main>
-<footer><b data-en="Have a project in mind?">برای پروژه‌ای به همکاری نیاز دارید؟</b><a href="https://www.linkedin.com/in/meysam-tofiq-4227862b9/">LinkedIn ↗</a></footer>
-<script>
-const root=document.documentElement
-document.querySelector('#language').onclick=()=>{
- const english=root.lang==='fa'
- root.lang=english?'en':'fa'
- root.dir=english?'ltr':'rtl'
- for(const node of document.querySelectorAll('[data-en]')){
-  node.dataset.fa ??= node.textContent
-  node.textContent=english?node.dataset.en:node.dataset.fa
- }
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>پروژه‌های میثم توفیق | نرم‌افزار ویندوز، وب و اتوماسیون اکسل</title>
+  <meta name="description" content="نمونه‌کارهای میثم توفیق، از نرم‌افزار CRM فارسی و داشبورد فروش تا کاتالوگ‌ساز PDF، ابزارهای اکسل و سایت‌های تعاملی. تصاویر و دموی هر پروژه را ببینید.">
+  <link rel="canonical" href="https://meysamtofiq.github.io/MeysamTofiq/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="Meysam Tofiq">
+  <meta property="og:title" content="پروژه‌های میثم توفیق | نرم‌افزار ویندوز، وب و اتوماسیون اکسل">
+  <meta property="og:description" content="نمونه‌کارهای میثم توفیق، از نرم‌افزار CRM فارسی و داشبورد فروش تا کاتالوگ‌ساز PDF، ابزارهای اکسل و سایت‌های تعاملی. تصاویر و دموی هر پروژه را ببینید.">
+  <meta property="og:url" content="https://meysamtofiq.github.io/MeysamTofiq/">
+  <meta property="og:image" content="https://meysamtofiq.github.io/MeysamTofiq/dashboard.webp">
+  <meta property="og:image:width" content="888">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="نمونهٔ داشبورد فروش و بازاریابی">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="portfolio.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "پروژه‌های میثم توفیق | نرم‌افزار ویندوز، وب و اتوماسیون اکسل",
+  "url": "https://meysamtofiq.github.io/MeysamTofiq/",
+  "description": "نمونه‌کارهای میثم توفیق، از نرم‌افزار CRM فارسی و داشبورد فروش تا کاتالوگ‌ساز PDF، ابزارهای اکسل و سایت‌های تعاملی. تصاویر و دموی هر پروژه را ببینید.",
+  "inLanguage": "fa",
+  "author": {
+    "@type": "Person",
+    "name": "Meysam Tofiq",
+    "alternateName": "میثم توفیق",
+    "url": "https://github.com/MeysamTofiq"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 20,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "پیغامنشر؛ نرم‌افزار CRM فارسی",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/crm.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "داشبوردساز فروش از اکسل",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/sales-dashboard-builder.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "آکسارو؛ فروشگاه اینترنتی و حسابداری انبار",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/axaro-showcase.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "کاتالوگ‌ساز PDF محصولات از اکسل و عکس",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/product-catalog-builder.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "ساخت لیست قیمت PDF از اکسل با MGP",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/mgp-price-list.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "دیدبان؛ تحلیل موجودی و کالاهای کم‌فروش",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/didban-inventory.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "فایل حسابداری فروشگاه در اکسل؛ تراوت مارکت",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/tavat-finance-excel.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "ادغام شیت‌های اکسل با حفظ قالب‌بندی",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/excel-merger-pro.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "تغییر نام گروهی فایل‌ها با اکسل",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/file-rename-manager.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "محاسبه‌گر هزینهٔ حمل بر اساس شهر",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/cargo-cost-calculator.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "یادآور کارها برای ویندوز با تقویم شمسی",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/windows-task-alarm.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "یادآور تولد کارکنان و مشتریان از اکسل",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/birthday-reminder-pro.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "مدیریت وظایف با ماتریس آیزنهاور",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/eisenhower-task-manager.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "name": "ربات تلگرام اعلان آگهی‌های دیوار",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/divar-alert-bot.html"
+      },
+      {
+        "@type": "ListItem",
+        "name": "Persian Screen OCR",
+        "url": "https://github.com/MeysamTofiq/persian-screen-ocr",
+        "position": 15
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "name": "درسا؛ سامانهٔ آموزش خیاطی",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/dorsa-sewing-school.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "name": "وب‌سایت سه‌بعدی مهدکودک مهدیار",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/mahdyar-kindergarten-site.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "name": "سفر سه‌بعدی زنبور از کندو با اسکرول",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/honey-3d-journey.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "name": "گالری چرخان محصولات با اسکرول",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/gsap-circular-gallery.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "name": "دستیار تدوین با ضرب‌آهنگ در افتر افکت",
+        "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/ae-beat-edit-assistant.html"
+      }
+    ]
+  }
 }
-</script></html>
+</script>
+</head>
+<body>
+<header>
+  <b dir="ltr">Meysam Tofiq <span>/ MT</span></b>
+  <nav aria-label="ناوبری اصلی">
+    <a href="#work" data-en="Projects">پروژه‌ها</a>
+    <a href="https://github.com/MeysamTofiq">GitHub</a>
+    <button type="button" id="language" data-en="فارسی">English</button>
+  </nav>
+</header>
+<main>
+  <section class="intro">
+    <p class="eyebrow" data-en="Meysam Tofiq · Software developer">میثم توفیق · توسعه‌دهندهٔ نرم‌افزار</p>
+    <h1 data-en="Software for sales and operations teams">نرم‌افزار برای تیم‌های فروش و عملیات</h1>
+    <p data-en="I build Windows and web tools for tracking customers, creating catalogs and analyzing Excel data. Explore the projects below or try the dashboard with six months of sample sales.">برای پیگیری مشتریان، ساخت کاتالوگ و تحلیل فایل‌های اکسل، نرم‌افزار ویندوز و وب می‌سازم. در دموی فروش می‌توانید با انتخاب هر کارشناس، عملکرد او را در شش ماه با داده‌های ساختگی بررسی کنید.</p>
+    <div class="actions">
+      <a href="sales.html" class="primary" data-en="Try the sales demo">اجرای دموی فروش</a>
+      <a href="https://www.linkedin.com/in/meysam-tofiq-4227862b9/" data-en="Get in touch ↗">گفت‌وگو در لینکدین ↗</a>
+    </div>
+  </section>
+  <section id="work">
+    <div class="heading"><h2 data-en="Project directory">فهرست پروژه‌ها</h2>
+      <p data-en="Select a project to see its details.">برای دیدن جزئیات، نام پروژه را انتخاب کنید.</p>
+    </div>
+    <nav class="contents" aria-label="دسته‌های پروژه‌ها">
+      <a href="#group-sales" data-en="Sales and CRM">فروش و ارتباط با مشتری</a>
+      <a href="#group-sheets" data-en="Excel and reporting">اکسل و گزارش‌گیری</a>
+      <a href="#group-work" data-en="Tasks and automation">کارهای روزانه و اتوماسیون</a>
+      <a href="#group-web" data-en="Web and creative tools">وب و ابزارهای خلاقانه</a>
+    </nav>
+    <section class="group" id="group-sales">
+      <h3 data-en="Sales and CRM">فروش و ارتباط با مشتری</h3>
+      <div class="entry">
+        <div><a href="crm.html" data-en="Payamnashr CRM">پیغامنشر؛ نرم‌افزار CRM فارسی</a>
+          <p data-en="Design custom forms and follow customer records, notes and changes in a Persian CRM.">ساخت فرم‌های سفارشی و پیگیری پرونده، یادداشت‌ها و تاریخچهٔ هر مشتری در یک محیط فارسی.</p></div>
+        <span lang="en" dir="ltr">Next.js · TypeScript · MongoDB</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/sales-dashboard-builder.html" data-en="Sales Dashboard Builder">داشبوردساز فروش از اکسل</a>
+          <p data-en="Turn Excel invoices into an offline sales dashboard. Filter 472 sample invoices by sales representative and compare six months of results.">تبدیل فاکتورهای اکسل به گزارش HTML آفلاین با نمودار روند فروش و فیلتر کارشناس.</p></div>
+        <span lang="en" dir="ltr">Python · pandas · PyQt5</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/axaro-showcase.html" data-en="Axaro Storefront">آکسارو؛ فروشگاه اینترنتی و حسابداری انبار</a>
+          <p data-en="Explore a Persian storefront with SKU-based photo matching, bulk product imports and order profit reports.">ورود گروهی محصولات، تطبیق عکس با کد کالا و محاسبهٔ سود هر سفارش در فروشگاه اینترنتی.</p></div>
+        <span lang="en" dir="ltr">E-commerce · Inventory accounting</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/product-catalog-builder.html" data-en="Catalog Studio">کاتالوگ‌ساز PDF محصولات از اکسل و عکس</a>
+          <p data-en="Combine a product spreadsheet and photos in a PDF catalog. Adjust the visual theme and preview the layout before exporting.">تبدیل فهرست اکسل و عکس‌های کالاها به کاتالوگ PDF با قالب و رنگ‌بندی قابل ویرایش.</p></div>
+        <span lang="en" dir="ltr">Python · PySide6 · PDF</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/mgp-price-list.html" data-en="MGP Price List Builder">ساخت لیست قیمت PDF از اکسل با MGP</a>
+          <p data-en="Map spreadsheet columns, search products and preview a price list formatted for mobile screens before saving it as a PDF.">انتخاب ستون‌های کالا و قیمت، جست‌وجوی رکوردها و پیش‌نمایش لیست قیمت برای موبایل.</p></div>
+        <span lang="en" dir="ltr">Python · PyQt5 · Excel</span>
+      </div>
+    </section>
+    <section class="group" id="group-sheets">
+      <h3 data-en="Excel and reporting">اکسل و گزارش‌گیری</h3>
+      <div class="entry">
+        <div><a href="projects/didban-inventory.html" data-en="Didban Inventory">دیدبان؛ تحلیل موجودی و کالاهای کم‌فروش</a>
+          <p data-en="Find slow-moving stock, review inventory value and reconstruct opening and closing balances from an Excel ledger.">شناسایی کالاهای کم‌فروش و بررسی ارزش موجودی، سود و تغییرات انبار از روی فایل اکسل.</p></div>
+        <span lang="en" dir="ltr">Python · Excel</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/tavat-finance-excel.html" data-en="Tavat Market Finance">فایل حسابداری فروشگاه در اکسل؛ تراوت مارکت</a>
+          <p data-en="Track sales, expenses, net profit and supplier commissions in one Excel workbook with a financial summary sheet.">گزارش فروش، هزینه، سود خالص و کمیسیون تأمین‌کنندگان در یک فایل اکسل با واحد تومان.</p></div>
+        <span lang="en" dir="ltr">Excel · openpyxl</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/excel-merger-pro.html" data-en="Excel Merger Pro">ادغام شیت‌های اکسل با حفظ قالب‌بندی</a>
+          <p data-en="Combine worksheets from multiple Excel files into one report while retaining cell colors, merged cells and column formatting.">قرار دادن شیت‌های چند فایل اکسل زیر هم با حفظ رنگ سلول‌ها، ادغام‌ها و ابعاد ستون‌ها.</p></div>
+        <span lang="en" dir="ltr">Python · openpyxl</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/file-rename-manager.html" data-en="File Rename Manager">تغییر نام گروهی فایل‌ها با اکسل</a>
+          <p data-en="Export filenames to Excel, edit old and new names side by side, then check for conflicts before a batch rename.">گرفتن فهرست فایل‌های پوشه در اکسل و بررسی تداخل نام‌ها پیش از تغییر گروهی آن‌ها.</p></div>
+        <span lang="en" dir="ltr">Python · Excel</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/cargo-cost-calculator.html" data-en="Cargo Cost Calculator">محاسبه‌گر هزینهٔ حمل بر اساس شهر</a>
+          <p data-en="Find a destination by name or code, set a per-item rate and calculate shipping costs for an order. Rates shown are illustrative.">جست‌وجوی شهر مقصد، تعیین نرخ هر کالا و محاسبهٔ هزینهٔ حمل با توجه به تعداد کالاها.</p></div>
+        <span lang="en" dir="ltr">Python · Flet</span>
+      </div>
+    </section>
+    <section class="group" id="group-work">
+      <h3 data-en="Tasks and automation">کارهای روزانه و اتوماسیون</h3>
+      <div class="entry">
+        <div><a href="projects/windows-task-alarm.html" data-en="Windows Task Alarm">یادآور کارها برای ویندوز با تقویم شمسی</a>
+          <p data-en="Organize tasks by category, filter by Jalali dates and set background reminders on Windows.">دسته‌بندی وظایف، تعیین تاریخ شمسی و تنظیم آلارم برای کارهای روزانه در ویندوز.</p></div>
+        <span lang="en" dir="ltr">Python · Flet · Windows</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/birthday-reminder-pro.html" data-en="Birthday Reminder Pro">یادآور تولد کارکنان و مشتریان از اکسل</a>
+          <p data-en="Import birthdays from Excel and get a Windows reminder three days before each birthday. The preview uses fictional entries.">خواندن تاریخ‌های تولد از اکسل و نمایش یادآوری در ویندوز سه روز پیش از هر تولد.</p></div>
+        <span lang="en" dir="ltr">Python · PyQt5 · Windows</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/eisenhower-task-manager.html" data-en="Eisenhower Task Manager">مدیریت وظایف با ماتریس آیزنهاور</a>
+          <p data-en="Sort tasks into four quadrants by urgency and importance. The React preview uses fictional team assignments.">تفکیک کارهای تیم بر اساس اهمیت و فوریت، همراه با گفت‌وگوی داخلی و تقویم شمسی.</p></div>
+        <span lang="en" dir="ltr">Flask · React · SQLite</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/divar-alert-bot.html" data-en="Divar Listing Alerts">ربات تلگرام اعلان آگهی‌های دیوار</a>
+          <p data-en="Choose cities, keywords and a price range for Telegram alerts. The menu preview uses the bot’s own labels and a fictional user.">دریافت اعلان آگهی‌های مرتبط با انتخاب شهر، گروه، کلمهٔ کلیدی و محدودهٔ قیمت.</p></div>
+        <span lang="en" dir="ltr">Telegram · Bot</span>
+      </div>
+      <div class="entry">
+        <div><a href="https://github.com/MeysamTofiq/persian-screen-ocr" data-en="Persian Screen OCR">استخراج متن فارسی از تصویر و PDF</a>
+          <p data-en="Extract Persian text and tables from images and PDFs. View the project on GitHub.">تشخیص متن و جدول فارسی با خروجی Word و Excel. معرفی پروژه در گیت‌هاب.</p></div>
+        <span lang="en" dir="ltr">Persian Screen OCR · GitHub</span>
+      </div>
+    </section>
+    <section class="group" id="group-web">
+      <h3 data-en="Web and creative tools">وب و ابزارهای خلاقانه</h3>
+      <div class="entry">
+        <div><a href="projects/dorsa-sewing-school.html" data-en="Dorsa Sewing School">درسا؛ سامانهٔ آموزش خیاطی</a>
+          <p data-en="Browse the Persian course site interface. This local React preview includes sample figures, without a running database or a live enrollment service.">رابط فارسی معرفی دوره‌های خیاطی، مشاهدهٔ مدرس‌ها و پیگیری پیشرفت هنرجویان.</p></div>
+        <span lang="en" dir="ltr">Next.js · React · Prisma</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/mahdyar-kindergarten-site.html" data-en="Mahdyar Kindergarten">وب‌سایت سه‌بعدی مهدکودک مهدیار</a>
+          <p data-en="A Persian kindergarten website with 3D scenes, information for parents and a static build with local fonts.">معرفی محیط مهدکودک، امکانات و تعرفه‌ها در یک وب‌سایت سه‌بعدی فارسی و راست‌به‌چپ.</p></div>
+        <span lang="en" dir="ltr">Three.js · Vite</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/honey-3d-journey.html" data-en="Honey 3D Journey">سفر سه‌بعدی زنبور از کندو با اسکرول</a>
+          <p data-en="Scroll from inside a beehive to explore different honeys in a single-page experience built with HTML, CSS and JavaScript.">معرفی انواع عسل در یک صفحهٔ تعاملی که با حرکت کاربر از داخل کندو شروع می‌شود.</p></div>
+        <span lang="en" dir="ltr">HTML · CSS · JavaScript</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/gsap-circular-gallery.html" data-en="GSAP Circular Gallery">گالری چرخان محصولات با اسکرول</a>
+          <p data-en="A scroll-driven product gallery that moves the active item from a circular arrangement to a central display using GSAP ScrollTrigger.">جابه‌جایی محصول انتخابی از حلقهٔ تصاویر به جایگاه اصلی با حرکت اسکرول.</p></div>
+        <span lang="en" dir="ltr">JavaScript · GSAP · ScrollTrigger</span>
+      </div>
+      <div class="entry">
+        <div><a href="projects/ae-beat-edit-assistant.html" data-en="AE Beat Edit Assistant">دستیار تدوین با ضرب‌آهنگ در افتر افکت</a>
+          <p data-en="Place amplitude-based markers, split a composition into intervals and arrange imported media in Adobe After Effects.">مارکرگذاری از روی دامنهٔ صدا، ساخت کامپوزیشن بین مارکرها و چیدمان عکس و ویدئو.</p></div>
+        <span lang="en" dir="ltr">ExtendScript · ScriptUI</span>
+      </div>
+    </section>
+    <div class="private" data-nosnippet>
+      <p data-en="Private projects: Aipersons, Personnel Manager Pro and Dariche. Screenshots are restricted to repository members.">پروژه‌های خصوصی: آیپرس، مدیریت امور پرسنلی و دریچه. تصاویر این سه پروژه فقط برای اعضای مجاز مخزن‌ها در دسترس است.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <b data-en="Have a project in mind?">برای پروژه‌ای به همکاری نیاز دارید؟</b>
+  <a href="https://www.linkedin.com/in/meysam-tofiq-4227862b9/">LinkedIn ↗</a>
+</footer>
+<script>
+  const root = document.documentElement;
+  document.querySelector('#language').onclick = () => {
+    const english = root.lang === 'fa';
+    root.lang = english ? 'en' : 'fa';
+    root.dir = english ? 'ltr' : 'rtl';
+    for (const node of document.querySelectorAll('[data-en]')) {
+      node.dataset.fa ??= node.textContent;
+      node.textContent = english ? node.dataset.en : node.dataset.fa;
+    }
+  };
+</script>
+</body>
+</html>

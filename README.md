@@ -45,7 +45,9 @@ I build desktop and web software for sales and operations teams. My Python tools
 
 ## 🚀 پروژه‌ها | Projects
 
-<p align="center">۲۳ مخزن شامل ۱۷ برنامهٔ عمومی، ۲ معرفی پروژه، ۳ پروژهٔ خصوصی و پروفایل<br>23 repositories including 17 public apps, 2 project showcases, 3 private projects, and this profile</p>
+<p align="center">۲۳ پروژه: ۱۸ برنامهٔ عمومی، ۲ معرفی پروژه و ۳ پروژهٔ خصوصی<br>23 projects: 18 public applications, 2 showcases and 3 private projects</p>
+
+<p align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/#work">فهرست پروژه‌ها و تصاویر محیط برنامه‌ها | Browse projects and interface previews</a></p>
 
 <table align="center">
   <thead>
@@ -57,7 +59,11 @@ I build desktop and web software for sales and operations teams. My Python tools
   <tbody>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/payamnashr-crm">payamnashr&#8209;crm</a></td>
-      <td align="center">پیغامنشر، مدیریت ارتباط با مشتری با فرم‌ساز و داشبورد (در حال توسعه)<br>Persian CRM with custom forms and dashboards (work in progress)</td>
+      <td align="center">پیغامنشر، نرم‌افزار CRM فارسی با فرم‌ساز، نمای ۳۶۰ درجهٔ مشتری و داشبورد (در حال توسعه)<br>Payamnashr CRM · Custom forms, Customer 360 and dashboards (development preview)</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/MeysamTofiq/persian-screen-ocr">Persian Screen OCR</a></td>
+      <td align="center">استخراج متن و جدول فارسی از تصویر و PDF با خروجی Word و Excel<br>Persian screen and PDF text recognition with Word and Excel export</td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/axaro-showcase">Axaro</a></td>
@@ -142,10 +148,6 @@ I build desktop and web software for sales and operations teams. My Python tools
     <tr>
       <td align="center">🔒&nbsp;<a href="https://github.com/MeysamTofiq/dariche-monitor">dariche&#8209;monitor</a></td>
       <td align="center">پروژهٔ&nbsp;خصوصی&nbsp;دریچه<br>Dariche&nbsp;private&nbsp;project</td>
-    </tr>
-    <tr>
-      <td align="center"><a href="https://github.com/MeysamTofiq/MeysamTofiq">MeysamTofiq</a></td>
-      <td align="center">پروفایل&nbsp;و&nbsp;معرفی&nbsp;پروژه‌ها<br>Developer&nbsp;profile&nbsp;&amp;&nbsp;portfolio</td>
     </tr>
   </tbody>
 </table>

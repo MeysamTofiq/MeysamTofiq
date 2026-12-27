@@ -1,17 +1,123 @@
-<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>پیغامنشر | Payamnashr CRM</title>
-<style>@font-face{font-family:Vazirmatn;src:url(Vazirmatn-Variable.woff2)}body{font:16px/1.7 Vazirmatn,sans-serif;width:min(1040px,92%);margin:32px auto;background:#f7f8f5;color:#102d36}a{color:#08655f}nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}button{background:white;color:#07534e;border:1px solid #08655f;font:inherit;padding:8px 12px;border-radius:8px;cursor:pointer}button[aria-pressed=true]{background:#08655f;color:white}img{width:100%;border:1px solid #ccd9d7;border-radius:12px}</style>
-<a href="./">نمونه‌کارها | Portfolio</a> · <a href="https://github.com/MeysamTofiq/payamnashr-crm">GitHub</a>
-<h1>پیغامنشر | Payamnashr CRM</h1>
-<p>تور تصویری نسخهٔ در حال توسعه با اطلاعات ساختگی. برای مشاهدهٔ هر صفحه دکمهٔ آن را انتخاب کنید.<br>Screenshot tour of the development build with synthetic data.</p>
-<nav><button data-file="dashboard" aria-pressed="true">داشبورد | Dashboard</button><button data-file="form-builder">فرم‌ساز | Forms</button><button data-file="notes">پرونده | Notes</button><button data-file="catalog">کاتالوگ | Catalog</button><button data-file="import">ورود داده | Import</button></nav>
-<img id="screen" src="crm/dashboard.webp" alt="داشبورد | Dashboard">
-<script>
-const image=document.querySelector('#screen')
-const buttons=document.querySelectorAll('button')
-for(const button of buttons) button.onclick=()=>{
- for(const item of buttons)item.setAttribute('aria-pressed',String(item===button))
- image.src=`crm/${button.dataset.file}.webp`
- image.alt=button.textContent
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>پیغامنشر؛ نرم‌افزار CRM فارسی | Payamnashr CRM</title>
+  <meta name="description" content="ساخت فرم‌های سفارشی و پیگیری پرونده، یادداشت‌ها و تاریخچهٔ هر مشتری در یک محیط فارسی.">
+  <link rel="canonical" href="https://meysamtofiq.github.io/MeysamTofiq/crm.html">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="Meysam Tofiq">
+  <meta property="og:title" content="پیغامنشر؛ نرم‌افزار CRM فارسی | Payamnashr CRM">
+  <meta property="og:description" content="ساخت فرم‌های سفارشی و پیگیری پرونده، یادداشت‌ها و تاریخچهٔ هر مشتری در یک محیط فارسی.">
+  <meta property="og:url" content="https://meysamtofiq.github.io/MeysamTofiq/crm.html">
+  <meta property="og:image" content="https://meysamtofiq.github.io/MeysamTofiq/crm/workspace.webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="1000">
+  <meta property="og:image:alt" content="فضای کار پیغامنشر با جست‌وجوی پرونده‌ها و دسترسی سریع به بخش‌ها">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="portfolio.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://meysamtofiq.github.io/MeysamTofiq/crm.html",
+  "name": "پیغامنشر؛ نرم‌افزار CRM فارسی",
+  "alternateName": "Payamnashr CRM",
+  "description": "ساخت فرم‌های سفارشی و پیگیری پرونده، یادداشت‌ها و تاریخچهٔ هر مشتری در یک محیط فارسی.",
+  "inLanguage": "fa",
+  "author": {
+    "@type": "Person",
+    "name": "Meysam Tofiq",
+    "url": "https://github.com/MeysamTofiq"
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "contentUrl": "https://meysamtofiq.github.io/MeysamTofiq/crm/workspace.webp",
+    "caption": "فضای کار پیغامنشر با جست‌وجوی پرونده‌ها و دسترسی سریع به بخش‌ها",
+    "width": 1440,
+    "height": 1000
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "پروژه‌های میثم توفیق",
+        "item": "https://meysamtofiq.github.io/MeysamTofiq/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "پیغامنشر؛ نرم‌افزار CRM فارسی",
+        "item": "https://meysamtofiq.github.io/MeysamTofiq/crm.html"
+      }
+    ]
+  }
 }
-</script></html>
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" dir="ltr" href="./">Meysam Tofiq <span>/ MT</span></a>
+  <nav aria-label="مسیر پروژه">
+    <a href="./#work">همهٔ پروژه‌ها</a>
+    <a href="./#group-sales">فروش و ارتباط با مشتری</a>
+  </nav>
+</header>
+<main class="project">
+  <article>
+    <div class="intro">
+      <p class="eyebrow"><bdi lang="en">Payamnashr CRM</bdi> · <bdi lang="en">Next.js · TypeScript · MongoDB</bdi></p>
+      <h1>پیغامنشر؛ نرم‌افزار CRM فارسی</h1>
+      <p>ساخت فرم‌های سفارشی و پیگیری پرونده، یادداشت‌ها و تاریخچهٔ هر مشتری در یک محیط فارسی.</p>
+      <p>در نسخهٔ آزمایشی ۰٫۲٫۰ می‌توانید برای هر بخش فرم تعریف کنید و دسترسی کاربران را تا سطح فیلد تنظیم کنید. در نمای ۳۶۰ درجهٔ مشتری، اطلاعات پرونده و فعالیت‌های مرتبط کنار هم قرار می‌گیرند.</p>
+      <p dir="ltr" lang="en">Design custom forms and follow customer records, notes and changes in a Persian CRM. The tour shows the 0.2.0 workspace alongside five views from the earlier demo.</p>
+      <div class="actions">
+        <a class="primary" href="https://github.com/MeysamTofiq/payamnashr-crm">پروژه در GitHub ↗</a>
+      </div>
+    </div>
+    <p>«فضای کار» مربوط به نسخهٔ ۰٫۲٫۰ است. پنج تصویر دیگر را از دموی نسخهٔ قبلی می‌توانید ببینید.</p>
+    <nav class="tour" aria-label="تصاویر پیغامنشر">
+      <button type="button" data-file="workspace" data-width="1440" data-height="1000" data-alt="فضای کار پیغامنشر با جست‌وجوی پرونده‌ها و دسترسی سریع به بخش‌ها" aria-pressed="true">فضای کار | Workspace</button>
+      <button type="button" data-file="dashboard" data-width="1440" data-height="1526" data-alt="نمودارها و گزارش‌های تحلیلی پیغامنشر" aria-pressed="false">داشبورد | Dashboard</button>
+      <button type="button" data-file="form-builder" data-width="1440" data-height="3382" data-alt="ویرایش ساختار و فیلدهای فرم در پیغامنشر" aria-pressed="false">فرم‌ساز | Forms</button>
+      <button type="button" data-file="notes" data-width="1440" data-height="2525" data-alt="یادداشت‌های پروندهٔ مشتری در پیغامنشر" aria-pressed="false">پرونده | Notes</button>
+      <button type="button" data-file="catalog" data-width="1440" data-height="1000" data-alt="فهرست کالاها و فرم تعریف محصول در پیغامنشر" aria-pressed="false">کاتالوگ | Catalog</button>
+      <button type="button" data-file="import" data-width="1440" data-height="1000" data-alt="ورود فایل و نتیجهٔ پردازش ردیف‌ها در پیغامنشر" aria-pressed="false">ورود داده | Import</button>
+    </nav>
+    <figure>
+      <a href="crm/workspace.webp"><img src="crm/workspace.webp" width="1440" height="1000" alt="فضای کار پیغامنشر با جست‌وجوی پرونده‌ها و دسترسی سریع به بخش‌ها"></a>
+      <figcaption><span>فضای کار پیغامنشر با اطلاعات ساختگی</span> <a href="crm/workspace.webp">اندازهٔ اصلی</a></figcaption>
+    </figure>
+  </article>
+  <section class="related">
+    <h2>پروژه‌های مرتبط</h2>
+    <nav aria-label="پروژه‌های مرتبط">
+      <a href="projects/mgp-price-list.html">ساخت لیست قیمت PDF از اکسل با MGP</a>
+      <a href="projects/sales-dashboard-builder.html">داشبوردساز فروش از اکسل</a>
+    </nav>
+  </section>
+</main>
+<footer><b>میثم توفیق · توسعه‌دهندهٔ نرم‌افزار</b><a href="./#work">بازگشت به فهرست پروژه‌ها</a></footer>
+<script>
+  const image = document.querySelector('figure img');
+  const buttons = document.querySelectorAll('.tour button');
+  for (const button of buttons) {
+    button.onclick = () => {
+      for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+      const { file, width, height, alt } = button.dataset;
+      image.width = Number(width);
+      image.height = Number(height);
+      image.alt = alt;
+      image.src = `crm/${file}.webp`;
+      for (const link of document.querySelectorAll('figure a')) link.href = image.src;
+      document.querySelector('figcaption span').textContent = `${alt} با اطلاعات ساختگی`;
+    };
+  }
+</script>
+</body>
+</html>
