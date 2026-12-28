@@ -25,13 +25,13 @@
 برای تیم‌های فروش و عملیات نرم‌افزار می‌سازم. کارم از بررسی فایل‌ها و فرایندهای روزمره شروع می‌شود و تا طراحی رابط، پیاده‌سازی منطق برنامه، آزمون و انتشار ادامه دارد.
 
 - **تحلیل داده و گزارش‌گیری** با Python، pandas و openpyxl داده‌های Excel را پاک‌سازی و یکپارچه می‌کنم. [داشبوردساز فروش](https://github.com/MeysamTofiq/sales-dashboard-builder) روند خرید مشتری و عملکرد کارشناسان را در یک گزارش HTML تعاملی و آفلاین نمایش می‌دهد.
-- **توسعهٔ وب و طراحی API** در [پیغامنشر](https://github.com/MeysamTofiq/payamnashr-crm) با TypeScript، Next.js و MongoDB روی فرم‌های قابل تنظیم، دسترسی در سطح فیلد، تاریخچهٔ تغییرات و ثبت تراکنشی اطلاعات کار می‌کنم.
+- **توسعهٔ وب و طراحی API** در [پیغام نشر](https://github.com/MeysamTofiq/payamnashr-crm) با TypeScript، Next.js و MongoDB روی فرم‌های قابل تنظیم، دسترسی در سطح فیلد، تاریخچهٔ تغییرات و ثبت تراکنشی اطلاعات کار می‌کنم.
 - **نرم‌افزار ویندوز و اتوماسیون** با PyQt و PySide ابزارهایی برای پردازش گروهی فایل‌ها و [ساخت کاتالوگ PDF از عکس و اکسل](https://github.com/MeysamTofiq/product-catalog-builder) توسعه می‌دهم.
 - **طراحی رابط کاربری** تجربهٔ ساخت رابط‌های فارسی و راست‌به‌چپ با React و صفحات سه‌بعدی تعاملی با Three.js و GSAP دارم.
 
 </div>
 
-I build desktop and web software for sales and operations teams. My Python tools turn spreadsheets into offline reports and product catalogs. I’m also developing Payamnashr, a Persian CRM with configurable forms, field-level permissions and an audit trail, using Next.js, TypeScript and MongoDB.
+I build desktop and web software for sales and operations teams. My Python tools turn spreadsheets into offline reports and product catalogs. I’m also developing Peygham Nashr, a Persian CRM with configurable forms, field-level permissions and an audit trail, using Next.js, TypeScript and MongoDB.
 
 [دموی فروش | Try the sales dashboard](https://meysamtofiq.github.io/MeysamTofiq/sales.html) · [نمونه‌کارها | Portfolio](https://meysamtofiq.github.io/MeysamTofiq/) · [گفت‌وگو دربارهٔ همکاری | Contact me on LinkedIn](https://www.linkedin.com/in/meysam-tofiq-4227862b9/)
 
@@ -58,8 +58,8 @@ I build desktop and web software for sales and operations teams. My Python tools
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/MeysamTofiq/payamnashr-crm">payamnashr&#8209;crm</a></td>
-      <td align="center">پیغامنشر، نرم‌افزار CRM فارسی با فرم‌ساز، نمای ۳۶۰ درجهٔ مشتری و داشبورد (در حال توسعه)<br>Payamnashr CRM · Custom forms, Customer 360 and dashboards (development preview)</td>
+      <td align="center"><a href="https://github.com/MeysamTofiq/payamnashr-crm">Peygham Nashr CRM</a></td>
+      <td align="center">پیغام نشر، نرم‌افزار CRM فارسی با فرم‌ساز، نمای ۳۶۰ درجهٔ مشتری و داشبورد (در حال توسعه)<br>Peygham Nashr CRM · Custom forms, Customer 360 and dashboards (development preview)</td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/persian-screen-ocr">Persian Screen OCR</a></td>
