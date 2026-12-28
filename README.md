@@ -26,6 +26,7 @@
 
 - **تحلیل داده و گزارش‌گیری** با Python، pandas و openpyxl داده‌های Excel را پاک‌سازی و یکپارچه می‌کنم. [داشبوردساز فروش](https://github.com/MeysamTofiq/sales-dashboard-builder) روند خرید مشتری و عملکرد کارشناسان را در یک گزارش HTML تعاملی و آفلاین نمایش می‌دهد.
 - **توسعهٔ وب و طراحی API** در [پیغام نشر](https://github.com/MeysamTofiq/payamnashr-crm) با TypeScript، Next.js و MongoDB روی فرم‌های قابل تنظیم، دسترسی در سطح فیلد، تاریخچهٔ تغییرات و ثبت تراکنشی اطلاعات کار می‌کنم.
+- **منابع انسانی و گردش کار** در [آیپرس](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html) داشبورد مرخصی، فرم‌ساز و کارتابل تأیید را به هم متصل کرده‌ام. دستیار فارسی پیام صوتی را به وظیفه‌ای با مسئول و مهلت تبدیل می‌کند.
 - **نرم‌افزار ویندوز و اتوماسیون** با PyQt و PySide ابزارهایی برای پردازش گروهی فایل‌ها و [ساخت کاتالوگ PDF از عکس و اکسل](https://github.com/MeysamTofiq/product-catalog-builder) توسعه می‌دهم.
 - **طراحی رابط کاربری** تجربهٔ ساخت رابط‌های فارسی و راست‌به‌چپ با React و صفحات سه‌بعدی تعاملی با Three.js و GSAP دارم.
 
@@ -44,6 +45,43 @@ I build desktop and web software for sales and operations teams. My Python tools
 ---
 
 ## 🚀 پروژه‌ها | Projects
+
+### [AiPersons](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en) · آیپرس
+
+<div dir="rtl">
+
+کارمند پیش از درخواست، ماندهٔ مرخصی خود و تقویم روزهای استفاده‌شده را می‌بیند. مدیر درخواست را در کارتابل بررسی می‌کند و واحد منابع انسانی به سابقهٔ تصمیم‌ها دسترسی دارد. برای هر شرکت می‌توان فرم، ترتیب تأییدها، شرط ارجاع، نقش‌ها و ظاهر فضای کاری را جداگانه تنظیم کرد.
+
+آیپرس پرونده و قرارداد کارکنان، چارت سازمانی، حقوق و مساعده، مأموریت و رسید هزینه، پیامک و گزارش‌های اکسل را پوشش می‌دهد. در چت هوشمند، یک پیام صوتی فارسی می‌تواند به وظیفه‌ای با مسئول و موعد تحویل تبدیل شود.
+
+[معرفی کامل و تصاویر فارسی](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html) · [وب‌سایت آیپرس](https://aipersons.ir/)
+
+</div>
+
+An employee checks their leave balance, a manager reviews the dates and HR can trace each decision. I built AiPersons with separate company workspaces, a visual form and workflow builder, conditional approvals and an inbox for assigned tasks. A Persian voice note can become a task with an owner and a deadline.
+
+The platform also covers contracts, organization charts, payroll, advances, travel expenses, SMS notifications and Excel reports. [Explore the English walkthrough](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en). The dashboard below uses sample data and English labels.
+
+[![داشبورد آیپرس با داده‌های نمونه | AiPersons leave balance, monthly chart and calendar](docs/previews/aipersons-dashboard-en.webp)](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en)
+
+<p align="center">
+  <a href="docs/previews/aipersons-btms.webp"><img width="49%" src="docs/previews/aipersons-btms.webp" alt="صفحه اصلی آیپرس | AiPersons home"></a>
+  <a href="docs/previews/aipersons-site-dashboard.webp"><img width="49%" src="docs/previews/aipersons-site-dashboard.webp" alt="داشبورد سایت آیپرس | Public dashboard preview"></a>
+</p>
+
+### [Axaro v2](https://github.com/MeysamTofiq/axaro-showcase) · آکسارو ۲
+
+<div dir="rtl">
+
+در [دموی آکسارو ۲](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/) روی یکی از شش کارت کالا بزنید تا مدل و دستهٔ آن را ببینید. فروشگاه کامل جست‌وجوی تخصصی، خرید مهمان، انتخاب مقصد روی نقشه، بررسی رسید، رهگیری مرسوله و مرجوعی بخشی از سفارش را پوشش می‌دهد. [معرفی امکانات](https://meysamtofiq.github.io/MeysamTofiq/projects/axaro-showcase.html)
+
+</div>
+
+[Try the English storefront](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/?lang=en) or [read the full case study](https://meysamtofiq.github.io/MeysamTofiq/projects/axaro-showcase.html#en). The complete store supports category-specific filters, guest checkout, address selection, receipt review, delivery tracking and partial returns. The [public code sample](https://github.com/MeysamTofiq/axaro-showcase/tree/main/preview) is limited to the interactive storefront.
+
+[![آکسارو نسخهٔ ۲ | Axaro v2 interactive storefront](docs/previews/axaro-v2-desktop-en.webp)](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/?lang=en)
+
+### فهرست پروژه‌ها | Project directory
 
 <p align="center">۲۳ پروژه با معرفی عمومی: ۱۸ برنامه و ۵ نمونه‌کار با توضیحات و تصویر<br>23 public project pages: 18 applications and 5 showcases</p>
 
@@ -66,8 +104,8 @@ I build desktop and web software for sales and operations teams. My Python tools
       <td align="center">استخراج متن و جدول فارسی از تصویر و PDF با خروجی Word و Excel<br>Persian screen and PDF text recognition with Word and Excel export</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/MeysamTofiq/axaro-showcase">Axaro</a></td>
-      <td align="center">آکسارو، فروشگاه اینترنتی و حسابداری انبار با محاسبهٔ سود هر سفارش، ثبت گروهی کالا و تطبیق خودکار عکس‌ها<br>Axaro storefront showcase with inventory accounting, order-level profit reports and bulk product imports</td>
+      <td align="center"><a href="https://github.com/MeysamTofiq/axaro-showcase">Axaro v2</a></td>
+      <td align="center">آکسارو ۲؛ ویترین تعاملی، پرداخت و پیگیری سفارش، گزارش فروش و سود هر سفارش<br>Interactive storefront, payment review, order tracking and gross profit reports</td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/MeysamTofiq/divar-alert-bot">divar&#8209;alert&#8209;bot</a></td>
@@ -138,8 +176,8 @@ I build desktop and web software for sales and operations teams. My Python tools
       <td align="center">دستیار&nbsp;تدوین&nbsp;ضرب‌آهنگ&nbsp;در&nbsp;افتر&nbsp;افکت<br>After&nbsp;Effects&nbsp;beat&nbsp;editing&nbsp;assistant</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html">Aipersons BTMS</a></td>
-      <td align="center">آیپرس؛ مدیریت منابع انسانی، طراحی فرایند و کارتابل سازمانی<br>HR management, visual workflow design and team inboxes</td>
+      <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html">AiPersons</a></td>
+      <td align="center">آیپرس؛ داشبورد مرخصی، قرارداد، کارتابل، گردش تأیید و دستیار صوتی فارسی<br>HR dashboard, contracts, visual workflows and Persian voice-to-task assistance</td>
     </tr>
     <tr>
       <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/personnel-manager-pro.html">Personnel Manager Pro</a></td>

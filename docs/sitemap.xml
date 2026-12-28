@@ -19,7 +19,11 @@
   <url>
     <loc>https://meysamtofiq.github.io/MeysamTofiq/projects/axaro-showcase.html</loc>
     <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/axaro-showcase.webp</image:loc></image:image>
+    <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/axaro-v2-mobile-fa.webp</image:loc></image:image>
+    <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/axaro-v2-desktop-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/axaro-v2-mobile-en.webp</image:loc></image:image>
   </url>
+  <url><loc>https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/</loc></url>
   <url>
     <loc>https://meysamtofiq.github.io/MeysamTofiq/projects/product-catalog-builder.html</loc>
     <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/product-catalog-builder.webp</image:loc></image:image>
@@ -87,6 +91,10 @@
   <url>
     <loc>https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html</loc>
     <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/aipersons-btms.webp</image:loc></image:image>
+    <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/aipersons-dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/aipersons-dashboard-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/aipersons-site-dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://meysamtofiq.github.io/MeysamTofiq/previews/aipersons-tasks.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://meysamtofiq.github.io/MeysamTofiq/projects/personnel-manager-pro.html</loc>

@@ -53,7 +53,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "آکسارو؛ فروشگاه اینترنتی و حسابداری انبار",
+        "name": "آکسارو ۲؛ از ویترین تا پیگیری سفارش",
         "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/axaro-showcase.html"
       },
       {
@@ -161,7 +161,7 @@
       {
         "@type": "ListItem",
         "position": 21,
-        "name": "آیپرس؛ مدیریت منابع انسانی و طراحی فرایند",
+        "name": "آیپرس؛ داشبورد منابع انسانی و گردش کار",
         "url": "https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html"
       },
       {
@@ -194,9 +194,11 @@
   <section class="intro">
     <p class="eyebrow" data-en="Meysam Tofiq · Software developer">میثم توفیق · توسعه‌دهندهٔ نرم‌افزار</p>
     <h1 data-en="Software for sales and operations teams">نرم‌افزار برای تیم‌های فروش و عملیات</h1>
-    <p data-en="I build Windows and web tools for tracking customers, creating catalogs and analyzing Excel data. Explore the projects below or try the dashboard with six months of sample sales.">برای پیگیری مشتریان، ساخت کاتالوگ و تحلیل فایل‌های اکسل، نرم‌افزار ویندوز و وب می‌سازم. در دموی فروش می‌توانید با انتخاب هر کارشناس، عملکرد او را در شش ماه با داده‌های ساختگی بررسی کنید.</p>
+    <p data-en="I build software for sales and HR teams. Explore how AiPersons handles leave requests, try the Axaro v2 storefront or filter six months of sample sales by representative.">برای تیم‌های فروش و منابع انسانی نرم‌افزار می‌سازم. مسیر درخواست مرخصی را در آیپرس ببینید، ویترین آکسارو ۲ را امتحان کنید یا در دموی فروش، عملکرد هر کارشناس را با شش ماه دادهٔ نمونه بررسی کنید.</p>
     <div class="actions">
       <a href="sales.html" class="primary" data-en="Try the sales demo">اجرای دموی فروش</a>
+      <a href="projects/aipersons-btms.html" data-en="AiPersons dashboard">داشبورد آیپرس</a>
+      <a href="axaro-v2/" data-en="Axaro v2 demo">دموی آکسارو ۲</a>
       <a href="https://www.linkedin.com/in/meysam-tofiq-4227862b9/" data-en="Get in touch ↗">گفت‌وگو در لینکدین ↗</a>
     </div>
   </section>
@@ -224,8 +226,8 @@
         <span lang="en" dir="ltr">Python · pandas · PyQt5</span>
       </div>
       <div class="entry">
-        <div><a href="projects/axaro-showcase.html" data-en="Axaro Storefront">آکسارو؛ فروشگاه اینترنتی و حسابداری انبار</a>
-          <p data-en="Explore a Persian storefront with SKU-based photo matching, bulk product imports and order profit reports.">ورود گروهی محصولات، تطبیق عکس با کد کالا و محاسبهٔ سود هر سفارش در فروشگاه اینترنتی.</p></div>
+        <div><a href="projects/axaro-showcase.html" data-en="Axaro v2 · Storefront and orders">آکسارو ۲؛ از ویترین تا پیگیری سفارش</a>
+          <p data-en="Try the interactive storefront. See how the full store handles shipping, receipt review, returns and gross profit per order.">ویترین تعاملی، انتخاب روش ارسال، بررسی رسید، مرجوعی و گزارش سود ناخالص هر سفارش.</p></div>
         <span lang="en" dir="ltr">E-commerce · Inventory accounting</span>
       </div>
       <div class="entry">
@@ -326,8 +328,8 @@
     <section class="group" id="group-business">
       <h3 data-en="HR and market monitoring">منابع انسانی و پایش بازار</h3>
       <div class="entry">
-        <div><a href="projects/aipersons-btms.html" data-en="Aipersons BTMS">آیپرس؛ مدیریت منابع انسانی و طراحی فرایند</a>
-          <p data-en="Design forms and approval workflows, assign tasks and track requests in a shared HR system.">ساخت فرم و گردش تأیید، ارجاع کار به افراد و پیگیری درخواست‌ها در کارتابل سازمانی.</p></div>
+        <div><a href="projects/aipersons-btms.html" data-en="AiPersons · HR and workflow automation">آیپرس؛ داشبورد منابع انسانی و گردش کار</a>
+          <p data-en="Explore the leave dashboard, build approval workflows, manage contracts and turn Persian voice notes into assigned tasks.">داشبورد مرخصی، مدیریت قرارداد و حقوق، فرم‌ساز و گردش تأیید، تبدیل پیام صوتی فارسی به وظیفه و پیگیری در کارتابل.</p></div>
         <span lang="en" dir="ltr">HR · Workflow automation</span>
       </div>
       <div class="entry">
@@ -349,15 +351,20 @@
 </footer>
 <script>
   const root = document.documentElement;
-  document.querySelector('#language').onclick = () => {
-    const english = root.lang === 'fa';
+  function setLanguage(english) {
     root.lang = english ? 'en' : 'fa';
     root.dir = english ? 'ltr' : 'rtl';
     for (const node of document.querySelectorAll('[data-en]')) {
       node.dataset.fa ??= node.textContent;
       node.textContent = english ? node.dataset.en : node.dataset.fa;
     }
-  };
+    for (const link of document.querySelectorAll('a[href^="projects/aipersons-btms.html"],a[href^="projects/axaro-showcase.html"]')) {
+      link.setAttribute('href', link.getAttribute('href').split('#')[0] + (english ? '#en' : ''));
+    }
+    document.querySelector('a[href^="axaro-v2/"]').setAttribute('href', english ? 'axaro-v2/?lang=en' : 'axaro-v2/');
+  }
+  document.querySelector('#language').onclick = () => setLanguage(root.lang === 'fa');
+  if (new URLSearchParams(location.search).get('lang') === 'en') setLanguage(true);
 </script>
 </body>
 </html>
