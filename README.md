@@ -46,7 +46,33 @@ I build desktop and web software for sales and operations teams. My Python tools
 
 ## 🚀 پروژه‌ها | Projects
 
-### [AiPersons](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en) · آیپرس
+### [AiPersons · Connected HR. Accountable workflows.](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en)
+
+**A clear view of people, decisions and the next action.**
+
+AiPersons connects employee records, administrative requests and team assignments in a configurable workspace for Persian-speaking organizations. I designed and developed the interface, backend and workflow connections so each responsibility has a focused view:
+
+- **HR teams:** personnel records, contract dates, leave balances and permission-scoped reporting.
+- **Managers:** an approval inbox, the context behind each request and a traceable decision history.
+- **Operations and finance:** configurable review routes for advances and travel expenses, with clear ownership across handoffs.
+
+**Beyond the dashboard:** visual form and workflow designers, conditional routing, organizational roles, payroll and payslips, Excel imports and supported exports, company branding, configured notifications, team chat and Persian voice-to-task.
+
+[**Explore the English product tour →**](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en) · [Product website (Persian)](https://aipersons.ir/)
+
+The tour includes selected images from the AiPersons presentation, sample-data interface renders and public previews. English captions explain the Persian application; the dashboard is adapted into English. **Application source, company databases and customer records remain private.**
+
+[![AiPersons: People. Decisions. Accountability. English overview with a sample employee dashboard.](docs/previews/aipersons-product-overview-en.webp)](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en)
+
+<p align="center">
+  <a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en-forms"><img width="49%" src="docs/previews/aipersons-form-builder.webp" alt="Form designer with fictional trip fields"></a>
+  <a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en-workflows"><img width="49%" src="docs/previews/aipersons-deck-handoff.webp" alt="Visual approval route and process handoff from the AiPersons presentation"></a>
+  <a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en-personnel"><img width="49%" src="docs/previews/aipersons-personnel.webp" alt="Fictional employee and contract records"></a>
+  <a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en-governance"><img width="49%" src="docs/previews/aipersons-deck-permissions.webp" alt="Role and action-level permission management from the presentation"></a>
+</p>
+
+<details>
+<summary>معرفی فارسی آیپرس</summary>
 
 <div dir="rtl">
 
@@ -58,16 +84,7 @@ I build desktop and web software for sales and operations teams. My Python tools
 
 </div>
 
-An employee checks their leave balance, a manager reviews the dates and HR can trace each decision. I built AiPersons with separate company workspaces, a visual form and workflow builder, conditional approvals and an inbox for assigned tasks. A Persian voice note can become a task with an owner and a deadline.
-
-The platform also covers contracts, organization charts, payroll, advances, travel expenses, SMS notifications and Excel reports. [Explore the English walkthrough](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en). The dashboard below uses sample data and English labels.
-
-[![داشبورد آیپرس با داده‌های نمونه | AiPersons leave balance, monthly chart and calendar](docs/previews/aipersons-dashboard-en.webp)](https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html#en)
-
-<p align="center">
-  <a href="docs/previews/aipersons-btms.webp"><img width="49%" src="docs/previews/aipersons-btms.webp" alt="صفحه اصلی آیپرس | AiPersons home"></a>
-  <a href="docs/previews/aipersons-site-dashboard.webp"><img width="49%" src="docs/previews/aipersons-site-dashboard.webp" alt="داشبورد سایت آیپرس | Public dashboard preview"></a>
-</p>
+</details>
 
 ### [Axaro v2](https://github.com/MeysamTofiq/axaro-showcase) · آکسارو ۲
 
@@ -177,7 +194,7 @@ The platform also covers contracts, organization charts, payroll, advances, trav
     </tr>
     <tr>
       <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/aipersons-btms.html">AiPersons</a></td>
-      <td align="center">آیپرس؛ داشبورد مرخصی، قرارداد، کارتابل، گردش تأیید و دستیار صوتی فارسی<br>HR dashboard, contracts, visual workflows and Persian voice-to-task assistance</td>
+      <td align="center">آیپرس؛ منابع انسانی، قرارداد، گردش تأیید و دستیار فارسی<br>Connected HR, configurable approvals, payroll and Persian voice-to-task</td>
     </tr>
     <tr>
       <td align="center"><a href="https://meysamtofiq.github.io/MeysamTofiq/projects/personnel-manager-pro.html">Personnel Manager Pro</a></td>
